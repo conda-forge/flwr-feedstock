@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: flwr
-  version: "1.45.0"
+  version: "1.46.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/flwr-${{ version }}.tar.gz
-  sha256: 809539cbb44f283423a1c12378ee67516e14a55bb6ba39035dd2ce8b70893161
+  sha256: d3bc4888a88ed4da3477f1c3db556d4c44ed8bd6badc17499887594fee7cb2de
 
 build:
   number: 0
