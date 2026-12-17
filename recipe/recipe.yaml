@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: flwr
-  version: "1.46.0"
+  version: "1.47.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/flwr-${{ version }}.tar.gz
-  sha256: d3bc4888a88ed4da3477f1c3db556d4c44ed8bd6badc17499887594fee7cb2de
+  sha256: 281aaefd5521435431b1b52bacb4e626d947b0eee0da4d1840ae15a0007843d0
 
 build:
   number: 0
@@ -60,7 +60,7 @@ requirements:
     - uvicorn-standard >=0.49.0,<0.50.0
     - fastapi >=0.138.0,<0.139.0
     - starlette >=1.3.1,<1.4.0
-    
+
     # From sqlalchemy[asyncio]
     - greenlet >=1
 
